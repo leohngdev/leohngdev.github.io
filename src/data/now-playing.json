@@ -1,17 +1,17 @@
 {
   "track": {
-    "id": "6zjK3WGMLd7F4r1dA3od7S",
-    "title": "Lose",
-    "artist": "Lily Massie",
-    "album": "Lose",
-    "href": "https://open.spotify.com/track/6zjK3WGMLd7F4r1dA3od7S",
+    "id": "2o8UIYty6BxcLqX2VAHuTL",
+    "title": "In Touch",
+    "artist": "Midas Hutch, Charli Taft, DAUL",
+    "album": "The Ride",
+    "href": "https://open.spotify.com/track/2o8UIYty6BxcLqX2VAHuTL",
     "live": false,
     "art": "now-playing.jpg",
     "palette": {
-      "raw": "#fde044",
-      "onLight": "#807122",
-      "onDark": "#fde044"
+      "raw": "#e89c83",
+      "onLight": "#966555",
+      "onDark": "#e89c83"
     },
-    "fetchedAt": "2026-11-28T00:43:54.218Z"
+    "fetchedAt": "2026-11-28T14:35:55.960Z"
   }
 }
