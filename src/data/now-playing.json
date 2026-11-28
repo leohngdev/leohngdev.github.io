@@ -1,17 +1,17 @@
 {
   "track": {
-    "id": "2o8UIYty6BxcLqX2VAHuTL",
-    "title": "In Touch",
-    "artist": "Midas Hutch, Charli Taft, DAUL",
-    "album": "The Ride",
-    "href": "https://open.spotify.com/track/2o8UIYty6BxcLqX2VAHuTL",
+    "id": "6FnXRfvhQsTbiMaiXb2gff",
+    "title": "Love Quotes",
+    "artist": "Jenevieve",
+    "album": "Love Quotes",
+    "href": "https://open.spotify.com/track/6FnXRfvhQsTbiMaiXb2gff",
     "live": false,
     "art": "now-playing.jpg",
     "palette": {
-      "raw": "#e89c83",
-      "onLight": "#966555",
-      "onDark": "#e89c83"
+      "raw": "#de600e",
+      "onLight": "#b8500c",
+      "onDark": "#de600e"
     },
-    "fetchedAt": "2026-11-28T14:35:55.960Z"
+    "fetchedAt": "2026-11-28T22:59:36.247Z"
   }
 }
