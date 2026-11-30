@@ -1,17 +1,17 @@
 {
   "track": {
-    "id": "0vc9Yey3PJ9BXcRycegj9b",
-    "title": "Let's Get It On",
-    "artist": "Kyle Dion",
-    "album": "If My Jeans Could Talk",
-    "href": "https://open.spotify.com/track/0vc9Yey3PJ9BXcRycegj9b",
+    "id": "1w1kjA2pD3agF17wLHhthB",
+    "title": "Faded Lve",
+    "artist": "Jenevieve",
+    "album": "CRYSALIS",
+    "href": "https://open.spotify.com/track/1w1kjA2pD3agF17wLHhthB",
     "live": false,
     "art": "now-playing.jpg",
     "palette": {
-      "raw": "#ffc600",
-      "onLight": "#896b00",
-      "onDark": "#ffc600"
+      "raw": "#855124",
+      "onLight": "#855124",
+      "onDark": "#a07754"
     },
-    "fetchedAt": "2026-11-29T23:22:43.605Z"
+    "fetchedAt": "2026-11-30T04:35:36.098Z"
   }
 }
