@@ -1,17 +1,13 @@
 {
   "track": {
-    "id": "0ny6sr26ROicSIpAatlVAP",
-    "title": "Wish U Well",
-    "artist": "underscores",
-    "album": "U",
-    "href": "https://open.spotify.com/track/0ny6sr26ROicSIpAatlVAP",
-    "live": false,
+    "id": "2Zs7Q7lJB1aUDL06rE2xN2",
+    "title": "Double Tragedy",
+    "artist": "Hailey Knox",
+    "album": "Double Tragedy",
+    "href": "https://open.spotify.com/track/2Zs7Q7lJB1aUDL06rE2xN2",
+    "live": true,
     "art": "now-playing.jpg",
-    "palette": {
-      "raw": "#1d7bb1",
-      "onLight": "#1b74a6",
-      "onDark": "#2b83b6"
-    },
-    "fetchedAt": "2026-12-01T07:56:40.783Z"
+    "palette": null,
+    "fetchedAt": "2026-12-02T09:32:10.496Z"
   }
 }
