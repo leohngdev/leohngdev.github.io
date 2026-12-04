@@ -1,13 +1,17 @@
 {
   "track": {
-    "id": "4gmGGGrJmSyKz5xmXRXcwr",
-    "title": "Be The One",
-    "artist": "Loek",
-    "album": "Be The One",
-    "href": "https://open.spotify.com/track/4gmGGGrJmSyKz5xmXRXcwr",
-    "live": false,
+    "id": "3lbgEhGLRZjj0ugAlmkVLU",
+    "title": "see through it",
+    "artist": "Amelia Moore",
+    "album": "he's still just not that into you!",
+    "href": "https://open.spotify.com/track/3lbgEhGLRZjj0ugAlmkVLU",
+    "live": true,
     "art": "now-playing.jpg",
-    "palette": null,
-    "fetchedAt": "2026-12-03T13:54:34.226Z"
+    "palette": {
+      "raw": "#ffa281",
+      "onLight": "#9b634f",
+      "onDark": "#ffa281"
+    },
+    "fetchedAt": "2026-12-04T09:19:07.293Z"
   }
 }
