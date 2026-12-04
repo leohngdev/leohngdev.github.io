@@ -1,17 +1,17 @@
 {
   "track": {
-    "id": "3lbgEhGLRZjj0ugAlmkVLU",
-    "title": "see through it",
-    "artist": "Amelia Moore",
-    "album": "he's still just not that into you!",
-    "href": "https://open.spotify.com/track/3lbgEhGLRZjj0ugAlmkVLU",
-    "live": true,
+    "id": "4JcS9WIUfDny6XJ82GqMpZ",
+    "title": "light",
+    "artist": "2hollis",
+    "album": "boy",
+    "href": "https://open.spotify.com/track/4JcS9WIUfDny6XJ82GqMpZ",
+    "live": false,
     "art": "now-playing.jpg",
     "palette": {
-      "raw": "#ffa281",
-      "onLight": "#9b634f",
-      "onDark": "#ffa281"
+      "raw": "#fae3cb",
+      "onLight": "#776c61",
+      "onDark": "#fae3cb"
     },
-    "fetchedAt": "2026-12-04T09:19:07.293Z"
+    "fetchedAt": "2026-12-04T19:56:10.867Z"
   }
 }
