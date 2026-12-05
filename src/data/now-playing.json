@@ -1,17 +1,17 @@
 {
   "track": {
-    "id": "4JcS9WIUfDny6XJ82GqMpZ",
-    "title": "light",
-    "artist": "2hollis",
-    "album": "boy",
-    "href": "https://open.spotify.com/track/4JcS9WIUfDny6XJ82GqMpZ",
+    "id": "6oR9Lb8TWwZ60ybem3SHF8",
+    "title": "Music All Over Her Body",
+    "artist": "Finn Askew",
+    "album": "Music All Over Her Body",
+    "href": "https://open.spotify.com/track/6oR9Lb8TWwZ60ybem3SHF8",
     "live": false,
     "art": "now-playing.jpg",
     "palette": {
-      "raw": "#fae3cb",
-      "onLight": "#776c61",
-      "onDark": "#fae3cb"
+      "raw": "#0c75c3",
+      "onLight": "#0c75c3",
+      "onDark": "#1b7dc7"
     },
-    "fetchedAt": "2026-12-04T19:56:10.867Z"
+    "fetchedAt": "2026-12-05T04:47:35.288Z"
   }
 }
