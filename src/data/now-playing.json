@@ -1,17 +1,17 @@
 {
   "track": {
-    "id": "7AjOrnbfXSiNfPRLV7XpM8",
-    "title": "commitment",
-    "artist": "sky",
-    "album": "commitment",
-    "href": "https://open.spotify.com/track/7AjOrnbfXSiNfPRLV7XpM8",
+    "id": "32fEvXFGD0OKJlRJ8Q9mzr",
+    "title": "Cotton Candy Blvd",
+    "artist": "India Shawn, Lucky Daye",
+    "album": "Cotton Candy Blvd",
+    "href": "https://open.spotify.com/track/32fEvXFGD0OKJlRJ8Q9mzr",
     "live": false,
     "art": "now-playing.jpg",
     "palette": {
-      "raw": "#d34046",
-      "onLight": "#c63c42",
-      "onDark": "#d64b51"
+      "raw": "#f01489",
+      "onLight": "#d41279",
+      "onDark": "#f01489"
     },
-    "fetchedAt": "2026-12-06T14:44:15.230Z"
+    "fetchedAt": "2026-12-06T23:39:49.162Z"
   }
 }
