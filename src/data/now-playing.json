@@ -1,17 +1,17 @@
 {
   "track": {
-    "id": "6oR9Lb8TWwZ60ybem3SHF8",
-    "title": "Music All Over Her Body",
-    "artist": "Finn Askew",
-    "album": "Music All Over Her Body",
-    "href": "https://open.spotify.com/track/6oR9Lb8TWwZ60ybem3SHF8",
+    "id": "6kh5cfH6NyQo8AZFsEJy0d",
+    "title": "Flight Risk",
+    "artist": "Jenevieve",
+    "album": "CRYSALIS",
+    "href": "https://open.spotify.com/track/6kh5cfH6NyQo8AZFsEJy0d",
     "live": false,
     "art": "now-playing.jpg",
     "palette": {
-      "raw": "#0c75c3",
-      "onLight": "#0c75c3",
-      "onDark": "#1b7dc7"
+      "raw": "#855124",
+      "onLight": "#855124",
+      "onDark": "#a07754"
     },
-    "fetchedAt": "2026-12-05T23:29:44.803Z"
+    "fetchedAt": "2026-12-06T04:22:06.380Z"
   }
 }
