@@ -1,17 +1,17 @@
 {
   "track": {
-    "id": "6kh5cfH6NyQo8AZFsEJy0d",
-    "title": "Flight Risk",
-    "artist": "Jenevieve",
-    "album": "CRYSALIS",
-    "href": "https://open.spotify.com/track/6kh5cfH6NyQo8AZFsEJy0d",
+    "id": "7AjOrnbfXSiNfPRLV7XpM8",
+    "title": "commitment",
+    "artist": "sky",
+    "album": "commitment",
+    "href": "https://open.spotify.com/track/7AjOrnbfXSiNfPRLV7XpM8",
     "live": false,
     "art": "now-playing.jpg",
     "palette": {
-      "raw": "#855124",
-      "onLight": "#855124",
-      "onDark": "#a07754"
+      "raw": "#d34046",
+      "onLight": "#c63c42",
+      "onDark": "#d64b51"
     },
-    "fetchedAt": "2026-12-06T04:22:06.380Z"
+    "fetchedAt": "2026-12-06T14:44:15.230Z"
   }
 }
