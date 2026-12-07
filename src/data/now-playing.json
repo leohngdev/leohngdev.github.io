@@ -1,17 +1,17 @@
 {
   "track": {
-    "id": "0qw6ZnTxdfS9fj648bN9A5",
-    "title": "Nxwhere",
-    "artist": "Jenevieve",
-    "album": "Division",
-    "href": "https://open.spotify.com/track/0qw6ZnTxdfS9fj648bN9A5",
+    "id": "0XPg6Wdh4eIMeibWCwo0Uv",
+    "title": "Turn Me On",
+    "artist": "Maeta",
+    "album": "Endless Night",
+    "href": "https://open.spotify.com/track/0XPg6Wdh4eIMeibWCwo0Uv",
     "live": false,
     "art": "now-playing.jpg",
     "palette": {
-      "raw": "#fdf607",
-      "onLight": "#787503",
-      "onDark": "#fdf607"
+      "raw": "#d07f00",
+      "onLight": "#a26300",
+      "onDark": "#d07f00"
     },
-    "fetchedAt": "2026-12-07T04:44:14.600Z"
+    "fetchedAt": "2026-12-07T17:38:12.726Z"
   }
 }
