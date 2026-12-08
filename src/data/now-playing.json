@@ -1,17 +1,17 @@
 {
   "track": {
-    "id": "1SEsEXpJ9RUJCwsPZxZG0R",
-    "title": "SINCERITY",
-    "artist": "SAILORR",
-    "album": "FROM FLORIDA'S FINEST",
-    "href": "https://open.spotify.com/track/1SEsEXpJ9RUJCwsPZxZG0R",
+    "id": "3ZGF81KurWZIn3PznVvrWy",
+    "title": "Video Calls",
+    "artist": "Taura Lamb",
+    "album": "Video Calls",
+    "href": "https://open.spotify.com/track/3ZGF81KurWZIn3PznVvrWy",
     "live": false,
     "art": "now-playing.jpg",
     "palette": {
-      "raw": "#f58c3e",
-      "onLight": "#9f5b28",
-      "onDark": "#f58c3e"
+      "raw": "#f25443",
+      "onLight": "#bd4234",
+      "onDark": "#f25443"
     },
-    "fetchedAt": "2026-12-08T05:48:56.792Z"
+    "fetchedAt": "2026-12-08T17:15:10.836Z"
   }
 }
