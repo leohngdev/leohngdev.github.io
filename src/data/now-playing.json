@@ -1,17 +1,17 @@
 {
   "track": {
-    "id": "3ZGF81KurWZIn3PznVvrWy",
-    "title": "Video Calls",
-    "artist": "Taura Lamb",
-    "album": "Video Calls",
-    "href": "https://open.spotify.com/track/3ZGF81KurWZIn3PznVvrWy",
+    "id": "6caiGtC5B8Fb7xW116RXEw",
+    "title": "CAROUSEL!",
+    "artist": "Adanna Duru",
+    "album": "NAPPY HOUR II",
+    "href": "https://open.spotify.com/track/6caiGtC5B8Fb7xW116RXEw",
     "live": false,
     "art": "now-playing.jpg",
     "palette": {
-      "raw": "#f25443",
-      "onLight": "#bd4234",
-      "onDark": "#f25443"
+      "raw": "#cb9f79",
+      "onLight": "#84674e",
+      "onDark": "#cb9f79"
     },
-    "fetchedAt": "2026-12-09T02:56:03.326Z"
+    "fetchedAt": "2026-12-09T19:29:34.747Z"
   }
 }
