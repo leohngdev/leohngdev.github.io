@@ -1,17 +1,13 @@
 {
   "track": {
-    "id": "6caiGtC5B8Fb7xW116RXEw",
-    "title": "CAROUSEL!",
-    "artist": "Adanna Duru",
-    "album": "NAPPY HOUR II",
-    "href": "https://open.spotify.com/track/6caiGtC5B8Fb7xW116RXEw",
-    "live": false,
+    "id": "1hhzOXn9QoI5vQfY3wxAiV",
+    "title": "POWDERED SUGAR",
+    "artist": "Julia Cooper",
+    "album": "POWDERED SUGAR",
+    "href": "https://open.spotify.com/track/1hhzOXn9QoI5vQfY3wxAiV",
+    "live": true,
     "art": "now-playing.jpg",
-    "palette": {
-      "raw": "#cb9f79",
-      "onLight": "#84674e",
-      "onDark": "#cb9f79"
-    },
-    "fetchedAt": "2026-12-09T19:29:34.747Z"
+    "palette": null,
+    "fetchedAt": "2026-12-10T11:38:11.493Z"
   }
 }
