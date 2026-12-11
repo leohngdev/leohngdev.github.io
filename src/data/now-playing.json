@@ -1,13 +1,17 @@
 {
   "track": {
-    "id": "1hhzOXn9QoI5vQfY3wxAiV",
-    "title": "POWDERED SUGAR",
-    "artist": "Julia Cooper",
-    "album": "POWDERED SUGAR",
-    "href": "https://open.spotify.com/track/1hhzOXn9QoI5vQfY3wxAiV",
-    "live": true,
+    "id": "6k8bvSPGptVkbEU72hFJu7",
+    "title": "what now?",
+    "artist": "KARLEE GIRL",
+    "album": "what now?",
+    "href": "https://open.spotify.com/track/6k8bvSPGptVkbEU72hFJu7",
+    "live": false,
     "art": "now-playing.jpg",
-    "palette": null,
-    "fetchedAt": "2026-12-10T11:38:11.493Z"
+    "palette": {
+      "raw": "#eca98c",
+      "onLight": "#906755",
+      "onDark": "#eca98c"
+    },
+    "fetchedAt": "2026-12-11T04:49:09.668Z"
   }
 }
