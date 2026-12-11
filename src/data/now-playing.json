@@ -1,17 +1,17 @@
 {
   "track": {
-    "id": "6k8bvSPGptVkbEU72hFJu7",
-    "title": "what now?",
-    "artist": "KARLEE GIRL",
-    "album": "what now?",
-    "href": "https://open.spotify.com/track/6k8bvSPGptVkbEU72hFJu7",
+    "id": "7HS6HfDFKL9QBZmCSqyNGZ",
+    "title": "back to him",
+    "artist": "Amelia Moore",
+    "album": "see through (remix)",
+    "href": "https://open.spotify.com/track/7HS6HfDFKL9QBZmCSqyNGZ",
     "live": false,
     "art": "now-playing.jpg",
     "palette": {
-      "raw": "#eca98c",
-      "onLight": "#906755",
-      "onDark": "#eca98c"
+      "raw": "#f55011",
+      "onLight": "#cb420e",
+      "onDark": "#f55011"
     },
-    "fetchedAt": "2026-12-11T04:49:09.668Z"
+    "fetchedAt": "2026-12-11T22:29:12.412Z"
   }
 }
