@@ -1,17 +1,17 @@
 {
   "track": {
-    "id": "70cHKK8bHAfJrOGVnfRG9J",
-    "title": "Nicole Kidman",
-    "artist": "ADÉLA",
-    "album": "PRIMA",
-    "href": "https://open.spotify.com/track/70cHKK8bHAfJrOGVnfRG9J",
+    "id": "6jTQijAuYxOd8DjQ8D6UkL",
+    "title": "What Do I Do",
+    "artist": "SZA",
+    "album": "SOS Deluxe: LANA",
+    "href": "https://open.spotify.com/track/6jTQijAuYxOd8DjQ8D6UkL",
     "live": false,
     "art": "now-playing.jpg",
     "palette": {
-      "raw": "#c30d32",
-      "onLight": "#c30d32",
-      "onDark": "#d34d69"
+      "raw": "#f9c956",
+      "onLight": "#866c2e",
+      "onDark": "#f9c956"
     },
-    "fetchedAt": "2026-12-14T02:41:32.741Z"
+    "fetchedAt": "2026-12-14T23:36:03.499Z"
   }
 }
