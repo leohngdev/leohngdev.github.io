@@ -1,17 +1,17 @@
 {
   "track": {
-    "id": "7J1uxwnxfQLu4APicE5Rnj",
-    "title": "Billie Jean",
-    "artist": "Michael Jackson",
-    "album": "Thriller",
-    "href": "https://open.spotify.com/track/7J1uxwnxfQLu4APicE5Rnj",
+    "id": "3vCiszoeXrPvWPquUytWvb",
+    "title": "Eternal Failure",
+    "artist": "Noa Milee",
+    "album": "Eternal Failure",
+    "href": "https://open.spotify.com/track/3vCiszoeXrPvWPquUytWvb",
     "live": false,
     "art": "now-playing.jpg",
     "palette": {
-      "raw": "#ba764f",
-      "onLight": "#9a6242",
-      "onDark": "#ba764f"
+      "raw": "#de0036",
+      "onLight": "#de0036",
+      "onDark": "#e53862"
     },
-    "fetchedAt": "2026-12-16T08:10:32.212Z"
+    "fetchedAt": "2026-12-16T20:27:01.743Z"
   }
 }
