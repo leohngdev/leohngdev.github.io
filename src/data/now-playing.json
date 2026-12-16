@@ -1,17 +1,17 @@
 {
   "track": {
-    "id": "6jTQijAuYxOd8DjQ8D6UkL",
-    "title": "What Do I Do",
-    "artist": "SZA",
-    "album": "SOS Deluxe: LANA",
-    "href": "https://open.spotify.com/track/6jTQijAuYxOd8DjQ8D6UkL",
+    "id": "7J1uxwnxfQLu4APicE5Rnj",
+    "title": "Billie Jean",
+    "artist": "Michael Jackson",
+    "album": "Thriller",
+    "href": "https://open.spotify.com/track/7J1uxwnxfQLu4APicE5Rnj",
     "live": false,
     "art": "now-playing.jpg",
     "palette": {
-      "raw": "#f9c956",
-      "onLight": "#866c2e",
-      "onDark": "#f9c956"
+      "raw": "#ba764f",
+      "onLight": "#9a6242",
+      "onDark": "#ba764f"
     },
-    "fetchedAt": "2026-12-15T17:07:05.771Z"
+    "fetchedAt": "2026-12-16T08:10:32.212Z"
   }
 }
