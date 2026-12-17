@@ -1,17 +1,17 @@
 {
   "track": {
-    "id": "3vCiszoeXrPvWPquUytWvb",
-    "title": "Eternal Failure",
-    "artist": "Noa Milee",
-    "album": "Eternal Failure",
-    "href": "https://open.spotify.com/track/3vCiszoeXrPvWPquUytWvb",
+    "id": "0JX2J58ewIwjhttBOg6iwn",
+    "title": "Astro Afterglow",
+    "artist": "Kyle Dion",
+    "album": "SOULAR",
+    "href": "https://open.spotify.com/track/0JX2J58ewIwjhttBOg6iwn",
     "live": false,
     "art": "now-playing.jpg",
     "palette": {
-      "raw": "#de0036",
-      "onLight": "#de0036",
-      "onDark": "#e53862"
+      "raw": "#cc3403",
+      "onLight": "#cc3403",
+      "onDark": "#d5562e"
     },
-    "fetchedAt": "2026-12-16T20:27:01.743Z"
+    "fetchedAt": "2026-12-17T03:35:42.003Z"
   }
 }
