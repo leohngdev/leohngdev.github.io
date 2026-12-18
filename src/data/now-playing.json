@@ -1,17 +1,17 @@
 {
   "track": {
-    "id": "0LsfA3w3zQh2fcN4XeHmSK",
-    "title": "Blue",
-    "artist": "PinkPantheress",
-    "album": "Heaven knows",
-    "href": "https://open.spotify.com/track/0LsfA3w3zQh2fcN4XeHmSK",
+    "id": "3Tr1Qgqand6Pr9XGiyWX8K",
+    "title": "done",
+    "artist": "sky",
+    "album": "good grief",
+    "href": "https://open.spotify.com/track/3Tr1Qgqand6Pr9XGiyWX8K",
     "live": false,
     "art": "now-playing.jpg",
     "palette": {
-      "raw": "#832316",
-      "onLight": "#832316",
-      "onDark": "#a9675e"
+      "raw": "#177ebe",
+      "onLight": "#1676b3",
+      "onDark": "#2586c2"
     },
-    "fetchedAt": "2026-12-17T21:32:32.710Z"
+    "fetchedAt": "2026-12-18T02:49:59.973Z"
   }
 }
