@@ -1,17 +1,17 @@
 {
   "track": {
-    "id": "3Tr1Qgqand6Pr9XGiyWX8K",
-    "title": "done",
-    "artist": "sky",
-    "album": "good grief",
-    "href": "https://open.spotify.com/track/3Tr1Qgqand6Pr9XGiyWX8K",
+    "id": "6sAFHFV7OWuSYuTNslP2HI",
+    "title": "Catching Bodies",
+    "artist": "Sekou",
+    "album": "Catching Bodies",
+    "href": "https://open.spotify.com/track/6sAFHFV7OWuSYuTNslP2HI",
     "live": false,
     "art": "now-playing.jpg",
     "palette": {
-      "raw": "#177ebe",
-      "onLight": "#1676b3",
-      "onDark": "#2586c2"
+      "raw": "#8d500d",
+      "onLight": "#8d500d",
+      "onDark": "#a67642"
     },
-    "fetchedAt": "2026-12-18T02:49:59.973Z"
+    "fetchedAt": "2026-12-18T11:39:45.882Z"
   }
 }
