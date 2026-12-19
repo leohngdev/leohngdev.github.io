@@ -1,17 +1,13 @@
 {
   "track": {
-    "id": "5LiJslg0y8OFUJz5r5YBgV",
-    "title": "SELFISH",
-    "artist": "BOY SODA",
-    "album": "SOULSTAR",
-    "href": "https://open.spotify.com/track/5LiJslg0y8OFUJz5r5YBgV",
+    "id": "1FvopJSST9ny5wtKWh6uCz",
+    "title": "Better with You",
+    "artist": "Jeff Bernat",
+    "album": "Better with You",
+    "href": "https://open.spotify.com/track/1FvopJSST9ny5wtKWh6uCz",
     "live": false,
     "art": "now-playing.jpg",
-    "palette": {
-      "raw": "#ca474b",
-      "onLight": "#be4347",
-      "onDark": "#cd5256"
-    },
-    "fetchedAt": "2026-12-19T16:05:16.745Z"
+    "palette": null,
+    "fetchedAt": "2026-12-19T20:37:31.428Z"
   }
 }
