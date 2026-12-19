@@ -1,17 +1,17 @@
 {
   "track": {
-    "id": "01lKzajF5Vd6hyUyz8pR08",
-    "title": "Nocturne",
-    "artist": "Jenevieve",
-    "album": "CRYSALIS",
-    "href": "https://open.spotify.com/track/01lKzajF5Vd6hyUyz8pR08",
+    "id": "2o8UIYty6BxcLqX2VAHuTL",
+    "title": "In Touch",
+    "artist": "Midas Hutch, Charli Taft, DAUL",
+    "album": "The Ride",
+    "href": "https://open.spotify.com/track/2o8UIYty6BxcLqX2VAHuTL",
     "live": false,
     "art": "now-playing.jpg",
     "palette": {
-      "raw": "#855124",
-      "onLight": "#855124",
-      "onDark": "#a07754"
+      "raw": "#e89c83",
+      "onLight": "#966555",
+      "onDark": "#e89c83"
     },
-    "fetchedAt": "2026-12-18T21:20:13.925Z"
+    "fetchedAt": "2026-12-19T02:46:38.273Z"
   }
 }
