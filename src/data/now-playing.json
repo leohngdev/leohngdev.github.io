@@ -1,17 +1,17 @@
 {
   "track": {
-    "id": "2o8UIYty6BxcLqX2VAHuTL",
-    "title": "In Touch",
-    "artist": "Midas Hutch, Charli Taft, DAUL",
-    "album": "The Ride",
-    "href": "https://open.spotify.com/track/2o8UIYty6BxcLqX2VAHuTL",
+    "id": "5LiJslg0y8OFUJz5r5YBgV",
+    "title": "SELFISH",
+    "artist": "BOY SODA",
+    "album": "SOULSTAR",
+    "href": "https://open.spotify.com/track/5LiJslg0y8OFUJz5r5YBgV",
     "live": false,
     "art": "now-playing.jpg",
     "palette": {
-      "raw": "#e89c83",
-      "onLight": "#966555",
-      "onDark": "#e89c83"
+      "raw": "#ca474b",
+      "onLight": "#be4347",
+      "onDark": "#cd5256"
     },
-    "fetchedAt": "2026-12-19T02:46:38.273Z"
+    "fetchedAt": "2026-12-19T11:05:19.824Z"
   }
 }
