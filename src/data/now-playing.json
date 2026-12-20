@@ -1,17 +1,13 @@
 {
   "track": {
-    "id": "4TDwsDQEBfX7sJAYEKedwZ",
-    "title": "Real Boy",
-    "artist": "Audrey Mika",
-    "album": "Real Boy",
-    "href": "https://open.spotify.com/track/4TDwsDQEBfX7sJAYEKedwZ",
+    "id": "2Zs7Q7lJB1aUDL06rE2xN2",
+    "title": "Double Tragedy",
+    "artist": "Hailey Knox",
+    "album": "Double Tragedy",
+    "href": "https://open.spotify.com/track/2Zs7Q7lJB1aUDL06rE2xN2",
     "live": false,
     "art": "now-playing.jpg",
-    "palette": {
-      "raw": "#fdd5c5",
-      "onLight": "#806c64",
-      "onDark": "#fdd5c5"
-    },
-    "fetchedAt": "2026-12-20T11:15:25.516Z"
+    "palette": null,
+    "fetchedAt": "2026-12-20T16:22:47.758Z"
   }
 }
