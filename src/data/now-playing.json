@@ -1,17 +1,17 @@
 {
   "track": {
-    "id": "2N3Jssaf3BUkLFwxNjj3iJ",
-    "title": "Nature's Perfume",
-    "artist": "Kyle Dion",
-    "album": "SOULAR (Deluxe)",
-    "href": "https://open.spotify.com/track/2N3Jssaf3BUkLFwxNjj3iJ",
+    "id": "4TDwsDQEBfX7sJAYEKedwZ",
+    "title": "Real Boy",
+    "artist": "Audrey Mika",
+    "album": "Real Boy",
+    "href": "https://open.spotify.com/track/4TDwsDQEBfX7sJAYEKedwZ",
     "live": false,
     "art": "now-playing.jpg",
     "palette": {
-      "raw": "#b22900",
-      "onLight": "#b22900",
-      "onDark": "#c66244"
+      "raw": "#fdd5c5",
+      "onLight": "#806c64",
+      "onDark": "#fdd5c5"
     },
-    "fetchedAt": "2026-12-20T02:28:47.580Z"
+    "fetchedAt": "2026-12-20T11:15:25.516Z"
   }
 }
