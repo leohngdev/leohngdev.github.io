@@ -1,13 +1,17 @@
 {
   "track": {
-    "id": "1FvopJSST9ny5wtKWh6uCz",
-    "title": "Better with You",
-    "artist": "Jeff Bernat",
-    "album": "Better with You",
-    "href": "https://open.spotify.com/track/1FvopJSST9ny5wtKWh6uCz",
+    "id": "2N3Jssaf3BUkLFwxNjj3iJ",
+    "title": "Nature's Perfume",
+    "artist": "Kyle Dion",
+    "album": "SOULAR (Deluxe)",
+    "href": "https://open.spotify.com/track/2N3Jssaf3BUkLFwxNjj3iJ",
     "live": false,
     "art": "now-playing.jpg",
-    "palette": null,
-    "fetchedAt": "2026-12-19T20:37:31.428Z"
+    "palette": {
+      "raw": "#b22900",
+      "onLight": "#b22900",
+      "onDark": "#c66244"
+    },
+    "fetchedAt": "2026-12-20T02:28:47.580Z"
   }
 }
