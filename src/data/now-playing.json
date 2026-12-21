@@ -1,13 +1,17 @@
 {
   "track": {
-    "id": "2Zs7Q7lJB1aUDL06rE2xN2",
-    "title": "Double Tragedy",
-    "artist": "Hailey Knox",
-    "album": "Double Tragedy",
-    "href": "https://open.spotify.com/track/2Zs7Q7lJB1aUDL06rE2xN2",
+    "id": "4q8iwMEtOM69cGiSKKWrCf",
+    "title": "DONE SHAVING 4 U",
+    "artist": "SAILORR",
+    "album": "FROM FLORIDA'S FINEST",
+    "href": "https://open.spotify.com/track/4q8iwMEtOM69cGiSKKWrCf",
     "live": false,
     "art": "now-playing.jpg",
-    "palette": null,
-    "fetchedAt": "2026-12-21T02:46:22.495Z"
+    "palette": {
+      "raw": "#f58c3e",
+      "onLight": "#9f5b28",
+      "onDark": "#f58c3e"
+    },
+    "fetchedAt": "2026-12-21T13:37:25.424Z"
   }
 }
