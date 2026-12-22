@@ -1,17 +1,17 @@
 {
   "track": {
-    "id": "4q8iwMEtOM69cGiSKKWrCf",
-    "title": "DONE SHAVING 4 U",
-    "artist": "SAILORR",
-    "album": "FROM FLORIDA'S FINEST",
-    "href": "https://open.spotify.com/track/4q8iwMEtOM69cGiSKKWrCf",
+    "id": "6mY0aTHgjIIhVYVwzcbUC0",
+    "title": "Echo",
+    "artist": "Talia Perese, EDYONTHEBEAT",
+    "album": "Echo",
+    "href": "https://open.spotify.com/track/6mY0aTHgjIIhVYVwzcbUC0",
     "live": false,
     "art": "now-playing.jpg",
     "palette": {
-      "raw": "#f58c3e",
-      "onLight": "#9f5b28",
-      "onDark": "#f58c3e"
+      "raw": "#cabd01",
+      "onLight": "#7b7301",
+      "onDark": "#cabd01"
     },
-    "fetchedAt": "2026-12-21T23:50:49.439Z"
+    "fetchedAt": "2026-12-22T04:27:24.474Z"
   }
 }
