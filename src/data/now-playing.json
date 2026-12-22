@@ -1,17 +1,17 @@
 {
   "track": {
-    "id": "6mY0aTHgjIIhVYVwzcbUC0",
-    "title": "Echo",
-    "artist": "Talia Perese, EDYONTHEBEAT",
-    "album": "Echo",
-    "href": "https://open.spotify.com/track/6mY0aTHgjIIhVYVwzcbUC0",
+    "id": "77D6bnJyqxaTR7EofBe6lX",
+    "title": "easy",
+    "artist": "Amelia Moore",
+    "album": "he's just not that into you!",
+    "href": "https://open.spotify.com/track/77D6bnJyqxaTR7EofBe6lX",
     "live": false,
     "art": "now-playing.jpg",
     "palette": {
-      "raw": "#cabd01",
-      "onLight": "#7b7301",
-      "onDark": "#cabd01"
+      "raw": "#e26e3e",
+      "onLight": "#b05630",
+      "onDark": "#e26e3e"
     },
-    "fetchedAt": "2026-12-22T04:27:24.474Z"
+    "fetchedAt": "2026-12-22T13:00:23.435Z"
   }
 }
