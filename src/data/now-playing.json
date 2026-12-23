@@ -1,17 +1,17 @@
 {
   "track": {
-    "id": "15FVfCwYvobj3c3bNRYgqm",
-    "title": "CATASTROPHIC CHEMICALS",
-    "artist": "KERSTY",
-    "album": "CATASTROPHIC CHEMICALS",
-    "href": "https://open.spotify.com/track/15FVfCwYvobj3c3bNRYgqm",
+    "id": "2ynasQ0XWUQbY6SXB4YGLa",
+    "title": "COME2ME",
+    "artist": "3ee",
+    "album": "MORELUV",
+    "href": "https://open.spotify.com/track/2ynasQ0XWUQbY6SXB4YGLa",
     "live": false,
     "art": "now-playing.jpg",
     "palette": {
-      "raw": "#9f0205",
-      "onLight": "#9f0205",
-      "onDark": "#c15b5d"
+      "raw": "#ba0e04",
+      "onLight": "#ba0e04",
+      "onDark": "#cf5952"
     },
-    "fetchedAt": "2026-12-23T03:43:06.162Z"
+    "fetchedAt": "2026-12-23T12:45:16.519Z"
   }
 }
