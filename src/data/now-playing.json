@@ -1,17 +1,17 @@
 {
   "track": {
-    "id": "22CM6ccoPLeaJyphwYfR7q",
-    "title": "LBD",
-    "artist": "Alex Slay",
-    "album": "LBD",
-    "href": "https://open.spotify.com/track/22CM6ccoPLeaJyphwYfR7q",
-    "live": false,
+    "id": "3DrkYwyu8QqZQ05r2gGqHi",
+    "title": "Mosquito",
+    "artist": "PinkPantheress",
+    "album": "Heaven knows",
+    "href": "https://open.spotify.com/track/3DrkYwyu8QqZQ05r2gGqHi",
+    "live": true,
     "art": "now-playing.jpg",
     "palette": {
-      "raw": "#04f7c9",
-      "onLight": "#027d66",
-      "onDark": "#04f7c9"
+      "raw": "#832316",
+      "onLight": "#832316",
+      "onDark": "#a9675e"
     },
-    "fetchedAt": "2026-12-25T12:41:56.863Z"
+    "fetchedAt": "2026-12-25T22:13:44.083Z"
   }
 }
