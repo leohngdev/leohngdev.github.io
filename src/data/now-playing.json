@@ -1,17 +1,17 @@
 {
   "track": {
-    "id": "2ynasQ0XWUQbY6SXB4YGLa",
-    "title": "COME2ME",
-    "artist": "3ee",
-    "album": "MORELUV",
-    "href": "https://open.spotify.com/track/2ynasQ0XWUQbY6SXB4YGLa",
+    "id": "22CM6ccoPLeaJyphwYfR7q",
+    "title": "LBD",
+    "artist": "Alex Slay",
+    "album": "LBD",
+    "href": "https://open.spotify.com/track/22CM6ccoPLeaJyphwYfR7q",
     "live": false,
     "art": "now-playing.jpg",
     "palette": {
-      "raw": "#ba0e04",
-      "onLight": "#ba0e04",
-      "onDark": "#cf5952"
+      "raw": "#04f7c9",
+      "onLight": "#027d66",
+      "onDark": "#04f7c9"
     },
-    "fetchedAt": "2026-12-25T03:29:33.273Z"
+    "fetchedAt": "2026-12-25T12:41:56.863Z"
   }
 }
