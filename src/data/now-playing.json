@@ -1,17 +1,17 @@
 {
   "track": {
-    "id": "2qReqmTNGm1hQG3wmar4EC",
-    "title": "Stranger - loop",
-    "artist": "Hailey Knox",
-    "album": "For The Best",
-    "href": "https://open.spotify.com/track/2qReqmTNGm1hQG3wmar4EC",
+    "id": "7vbWVpYEK2rhBdmLf5DZf9",
+    "title": "BELLY",
+    "artist": "SAILORR",
+    "album": "FROM FLORIDA'S FINEST",
+    "href": "https://open.spotify.com/track/7vbWVpYEK2rhBdmLf5DZf9",
     "live": false,
     "art": "now-playing.jpg",
     "palette": {
-      "raw": "#da7e49",
-      "onLight": "#a05c36",
-      "onDark": "#da7e49"
+      "raw": "#f58c3e",
+      "onLight": "#9f5b28",
+      "onDark": "#f58c3e"
     },
-    "fetchedAt": "2026-12-26T17:15:46.402Z"
+    "fetchedAt": "2026-12-26T21:06:53.460Z"
   }
 }
