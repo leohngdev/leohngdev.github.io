@@ -1,17 +1,17 @@
 {
   "track": {
-    "id": "3DrkYwyu8QqZQ05r2gGqHi",
-    "title": "Mosquito",
-    "artist": "PinkPantheress",
-    "album": "Heaven knows",
-    "href": "https://open.spotify.com/track/3DrkYwyu8QqZQ05r2gGqHi",
-    "live": true,
+    "id": "6Mqj4plQzZgzFGcPAbs1fJ",
+    "title": "Truce",
+    "artist": "Hailey Knox",
+    "album": "Truce",
+    "href": "https://open.spotify.com/track/6Mqj4plQzZgzFGcPAbs1fJ",
+    "live": false,
     "art": "now-playing.jpg",
     "palette": {
-      "raw": "#832316",
-      "onLight": "#832316",
-      "onDark": "#a9675e"
+      "raw": "#ce6453",
+      "onLight": "#ab5345",
+      "onDark": "#ce6453"
     },
-    "fetchedAt": "2026-12-25T22:13:44.083Z"
+    "fetchedAt": "2026-12-26T03:28:40.722Z"
   }
 }
