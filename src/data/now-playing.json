@@ -1,17 +1,17 @@
 {
   "track": {
-    "id": "6Mqj4plQzZgzFGcPAbs1fJ",
-    "title": "Truce",
+    "id": "2qReqmTNGm1hQG3wmar4EC",
+    "title": "Stranger - loop",
     "artist": "Hailey Knox",
-    "album": "Truce",
-    "href": "https://open.spotify.com/track/6Mqj4plQzZgzFGcPAbs1fJ",
+    "album": "For The Best",
+    "href": "https://open.spotify.com/track/2qReqmTNGm1hQG3wmar4EC",
     "live": false,
     "art": "now-playing.jpg",
     "palette": {
-      "raw": "#ce6453",
-      "onLight": "#ab5345",
-      "onDark": "#ce6453"
+      "raw": "#da7e49",
+      "onLight": "#a05c36",
+      "onDark": "#da7e49"
     },
-    "fetchedAt": "2026-12-26T03:28:40.722Z"
+    "fetchedAt": "2026-12-26T11:58:56.178Z"
   }
 }
