@@ -1,13 +1,17 @@
 {
   "track": {
-    "id": "3wPKoNUbGSzoTj5N3g546x",
-    "title": "mindreader",
-    "artist": "Anieszka",
-    "album": "mindreader",
-    "href": "https://open.spotify.com/track/3wPKoNUbGSzoTj5N3g546x",
+    "id": "6mY0aTHgjIIhVYVwzcbUC0",
+    "title": "Echo",
+    "artist": "Talia Perese, EDYONTHEBEAT",
+    "album": "Echo",
+    "href": "https://open.spotify.com/track/6mY0aTHgjIIhVYVwzcbUC0",
     "live": false,
     "art": "now-playing.jpg",
-    "palette": null,
-    "fetchedAt": "2026-12-27T02:56:32.303Z"
+    "palette": {
+      "raw": "#cabd01",
+      "onLight": "#7b7301",
+      "onDark": "#cabd01"
+    },
+    "fetchedAt": "2026-12-27T12:11:28.064Z"
   }
 }
