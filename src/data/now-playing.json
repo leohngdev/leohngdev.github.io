@@ -1,17 +1,13 @@
 {
   "track": {
-    "id": "7vbWVpYEK2rhBdmLf5DZf9",
-    "title": "BELLY",
-    "artist": "SAILORR",
-    "album": "FROM FLORIDA'S FINEST",
-    "href": "https://open.spotify.com/track/7vbWVpYEK2rhBdmLf5DZf9",
+    "id": "3wPKoNUbGSzoTj5N3g546x",
+    "title": "mindreader",
+    "artist": "Anieszka",
+    "album": "mindreader",
+    "href": "https://open.spotify.com/track/3wPKoNUbGSzoTj5N3g546x",
     "live": false,
     "art": "now-playing.jpg",
-    "palette": {
-      "raw": "#f58c3e",
-      "onLight": "#9f5b28",
-      "onDark": "#f58c3e"
-    },
-    "fetchedAt": "2026-12-26T21:06:53.460Z"
+    "palette": null,
+    "fetchedAt": "2026-12-27T02:56:32.303Z"
   }
 }
