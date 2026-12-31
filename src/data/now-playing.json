@@ -1,17 +1,17 @@
 {
   "track": {
-    "id": "1cM1snkcQwkdMnCHlFSAOU",
-    "title": "Stay In",
-    "artist": "Adanna Duru, Leven Kali",
-    "album": "NAPPY HOUR",
-    "href": "https://open.spotify.com/track/1cM1snkcQwkdMnCHlFSAOU",
+    "id": "6sAFHFV7OWuSYuTNslP2HI",
+    "title": "Catching Bodies",
+    "artist": "Sekou",
+    "album": "Catching Bodies",
+    "href": "https://open.spotify.com/track/6sAFHFV7OWuSYuTNslP2HI",
     "live": false,
     "art": "now-playing.jpg",
     "palette": {
-      "raw": "#ff7630",
-      "onLight": "#b05121",
-      "onDark": "#ff7630"
+      "raw": "#8d500d",
+      "onLight": "#8d500d",
+      "onDark": "#a67642"
     },
-    "fetchedAt": "2026-12-31T03:56:35.375Z"
+    "fetchedAt": "2026-12-31T13:31:33.810Z"
   }
 }
