@@ -1,17 +1,13 @@
 {
   "track": {
-    "id": "6sAFHFV7OWuSYuTNslP2HI",
-    "title": "Catching Bodies",
-    "artist": "Sekou",
-    "album": "Catching Bodies",
-    "href": "https://open.spotify.com/track/6sAFHFV7OWuSYuTNslP2HI",
+    "id": "76EKnjtcSKSimeANeExgaU",
+    "title": "limbo (feat. pH-1)",
+    "artist": "Moon Sujin, pH-1",
+    "album": "limbo (feat. pH-1)",
+    "href": "https://open.spotify.com/track/76EKnjtcSKSimeANeExgaU",
     "live": false,
     "art": "now-playing.jpg",
-    "palette": {
-      "raw": "#8d500d",
-      "onLight": "#8d500d",
-      "onDark": "#a67642"
-    },
-    "fetchedAt": "2026-12-31T13:31:33.810Z"
+    "palette": null,
+    "fetchedAt": "2026-12-31T22:52:43.327Z"
   }
 }
